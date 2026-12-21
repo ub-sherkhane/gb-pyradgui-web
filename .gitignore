@@ -1,0 +1,32 @@
+﻿# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Patient data
+patient_data/
+clinical_data/
+outputs/
+*.dcm
+*.nii
+*.nii.gz
+*.nrrd
+*.mha
+*.mhd
+
+# OS files
+Thumbs.db
+.DS_Store

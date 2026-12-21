@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use PyRadGUI Web, please cite the original PyRadGUI software article and acknowledge the modernization contributors."
+title: "PyRadGUI Web"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/Bionic-TMH/PyRadGUI"
+version: "2.0.0a2"
+authors:
+  - family-names: Sherkhane
+    given-names: Umesh B.
+    orcid: "https://orcid.org/0000-0001-5998-3206"
+references:
+  - type: article
+    authors:
+      - family-names: Sherkhane
+        given-names: Umesh B.
+      - family-names: Jha
+        given-names: Ashish Kumar
+      - family-names: Mithun
+        given-names: Sneha
+    title: "PyRadGUI: A GUI based radiomics extractor software"
+    journal: F1000Research
+    year: 2023
+    volume: "12"
+    article-number: "259"
+    doi: "10.12688/f1000research.129826.1"
