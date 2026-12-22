@@ -1,5 +1,7 @@
 # PyRadGUI Web
 
+<img width="1815" height="912" alt="image" src="https://github.com/user-attachments/assets/419caa39-4a65-4cc5-b1a1-91602c1d3f9d" />
+
 A modern web-based radiomics extraction and analysis platform for medical imaging research.
 
 ## Features
